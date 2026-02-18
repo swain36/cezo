@@ -1,0 +1,7 @@
+{
+  "name": "Cezo",
+  "description": "A comprehensive service management and payment platform for small and medium service providers to manage members, payments, attendance, and communication.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
